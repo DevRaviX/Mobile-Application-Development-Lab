@@ -1,0 +1,20 @@
+# OS & Editor
+.DS_Store
+*.swp
+*.swo
+.vscode/
+.idea/
+*.iml
+
+# Android & Gradle Build Artifacts
+local.properties
+.gradle/
+.kotlin/
+**/build/
+captures/
+*.hprof
+
+# Signing Keystores (keep private credentials out of version control)
+*.jks
+*.keystore
+keystore/

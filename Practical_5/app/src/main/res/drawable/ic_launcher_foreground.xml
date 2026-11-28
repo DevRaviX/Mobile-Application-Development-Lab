@@ -1,0 +1,22 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Serving cloche handle -->
+    <path
+        android:fillColor="#FFB703"
+        android:pathData="M54,31A4,4 0 1,1 53.99,31Z" />
+    <!-- Serving cloche dome -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M28,60C28,45.64 39.64,34 54,34C68.36,34 80,45.64 80,60Z" />
+    <!-- Serving tray base -->
+    <path
+        android:fillColor="#FFB703"
+        android:pathData="M22,63H86A3,3 0 0,1 89,66V66A3,3 0 0,1 86,69H22A3,3 0 0,1 19,66V66A3,3 0 0,1 22,63Z" />
+    <!-- Table surface & legs -->
+    <path
+        android:fillColor="#D8F3DC"
+        android:pathData="M28,74H80V78H56V86H52V78H28Z" />
+</vector>
